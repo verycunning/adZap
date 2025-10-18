@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AdZap Settings</title>
+  <link rel="stylesheet" type="text/css" href="options.css">
+</head>
+<body>
+  <h1>AdZap Settings</h1>
+
+  <h2>General</h2>
+  <div id="generalSettings">
+    <label>
+      <input type="checkbox" id="cosmeticFiltering"> Enable Cosmetic Filtering (hides ad placeholders)
+    </label>
+  </div>
+
+  <h2>Filter Lists</h2>
+  <div id="filterLists">
+    <label>
+      <input type="checkbox" id="easylist"> EasyList (General ad blocking)
+    </label>
+    <br>
+    <label>
+      <input type="checkbox" id="easyprivacy"> EasyPrivacy (Anti-tracking)
+    </label>
+    <br>
+    <label>
+      <input type="checkbox" id="adguard"> AdGuard Base (General ad blocking)
+    </label>
+    <br>
+    <label>
+      <input type="checkbox" id="nocoin"> NoCoin (Cryptocurrency miner blocking)
+    </label>
+  </div>
+
+  <h2>Custom Filter Rules</h2>
+  <textarea id="customRules" rows="10" cols="50" placeholder="Enter one rule per line, e.g., ||example.com^"></textarea>
+  <br>
+  <button id="saveCustomRules">Save Rules</button>
+
+  <h2>Whitelist</h2>
+  <textarea id="whitelist" rows="10" cols="50" placeholder="Enter one domain per line, e.g., example.com"></textarea>
+  <br>
+  <button id="saveWhitelist">Save Whitelist</button>
+
+  <h2>Settings Management</h2>
+  <button id="exportSettings">Export Settings</button>
+  <button id="importSettings">Import Settings</button>
+  <input type="file" id="importFile" style="display: none;" accept=".json">
+
+  <script src="options.js"></script>
+</body>
+</html>

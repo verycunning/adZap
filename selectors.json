@@ -1,0 +1,10 @@
+[
+  ".ad",
+  ".ads",
+  ".advert",
+  ".advertisement",
+  ".banner-ad",
+  ".google-ad",
+  "[id^='ad_']",
+  "[id*='_ad_']"
+]
